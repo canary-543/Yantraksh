@@ -1,6 +1,6 @@
 
 import React from 'react';
-import LoadingBar from './components/LoadingBar';
+import LoadingBar from './components/LoadingBar.tsx';
 
 const App: React.FC = () => {
   return (
@@ -23,10 +23,10 @@ const App: React.FC = () => {
         </div>
       </main>
 
-      {/* Empty footer to maintain spacing if needed, but no content */}
+      {/* Empty footer to maintain spacing */}
       <footer className="p-8 h-20"></footer>
 
-      {/* Aesthetic grain/overlay for professional feel */}
+      {/* Aesthetic grain/overlay */}
       <div className="fixed inset-0 pointer-events-none opacity-[0.03] bg-[url('https://grainy-gradients.vercel.app/noise.svg')] z-0"></div>
     </div>
   );
